@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>NFS-e | Portal Contribuinte</title>
+    <!--link href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i" rel="stylesheet"-->
+    
+
+    
+    
+
+    
+    
+
+    
+    
+    
+    
+    
+
+    
+
+</head>
+<body class="modal-open" style="padding-right: 15px;">
+    <nav class="navbar navbarMini navbar-default navbar-fixed-top">
+        <div class="container">
+            <div class="navbar-header">
+                <div class="navbar-brand">
+                    <a href="https://www.nfse.gov.br/EmissorNacional/"><img src="logo-nfse-assinatura-horizontal.svg" alt="Logo NFS-e"></a>
+                </div>
+            </div>
+            <ul class="nav navbar-nav navbar-right">
+                <li>
+                    Logado como: <span class="inscricao">111.111.111-20</span>
+                </li>
+                    <li>
+                        Representando: <span class="inscricao">11.111.111/0001-11</span>
+                    </li>
+                <li>
+                    <div class="timer pull-right"><span class="sessionTimeout">19:33</span></div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <button id="btnTopo" title="Rolar para o topo" onclick="ScrollToTop()"></button>
+    <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Emitidas#main-content" class="skip-link">Ir para conteúdo</a>
+            <div class="pnlMarcadorAmbiente"><span style="display: block;height: 5px;"></span></div>
+    <nav class="navbar navbar-default navbar-static-top">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <div class="navbar-brand completa">
+                    <a href="https://www.nfse.gov.br/EmissorNacional/"><img src="logo-nfse-assinatura-horizontal.svg" alt="Logo NFS-e"></a>
+                </div>
+                <div class="navbar-brand simples">
+                    <a href="https://www.nfse.gov.br/EmissorNacional/"><img src="logo-header-simples.svg" alt="Logo NFS-e"></a>
+                </div>
+            </div>
+            <div id="navbar" class="navbar-collapse collapse">
+                <ul class="nav navbar-nav navbar-right">
+                    <li>
+                        <a href="https://www.nfse.gov.br/EmissorNacional/" data-toggle="tooltip" data-placement="bottom" title="" data-original-title="Principal"><div><img src="menu-home-35.svg"></div><span class="nome-mobile">Página Principal</span></a>
+                    </li>
+                    
+                    <li class="dropdown">
+                        <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Emitidas#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">
+                            <div><img src="menu-nova-35.svg"><span class="caret"></span></div><span class="nome-mobile">Nova NFS-e</span>
+                        </a>
+                        <ul class="dropdown-menu main-menu" style="right: -5px; margin-top: 5px;">
+                            <li class="dropdown-header titulo-menu">Tipos de emissão:</li>
+                            <li>
+                                <a href="https://www.nfse.gov.br/EmissorNacional/DPS/Pessoas">Emissão completa</a>
+                            </li>
+                            <li>
+                                <a href="https://www.nfse.gov.br/EmissorNacional/DPS/Simplificada">Emissão simplificada</a>
+                            </li>
+                            <li>
+                                <a href="https://www.nfse.gov.br/EmissorNacional/ByPass/Pessoas">Emissão por decisão administrativa/judicial</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Emitidas#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">
+                            <div><img src="menu-notas-35.svg"><span class="caret"></span></div><span class="nome-mobile">Notas</span>
+                        </a>
+                        <ul class="dropdown-menu main-menu" style="right: -5px; margin-top: 5px;">
+                            <li class="dropdown-header titulo-menu">Consultas:</li>
+                            <li>
+                                <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Emitidas">NFS-e Emitidas</a>
+                            </li>
+                            <li>
+                                <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Recebidas">NFS-e Recebidas</a>
+                            </li>
+                            <li>
+                                <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Rascunhos">Rascunhos</a>
+                            </li>
+                        </ul>
+                    </li>
+                    
+
+                    <li class="divisor"></li>
+                    <li class="dropdown perfil">
+                        <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Emitidas#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" style="">
+
+                                <div>
+                                    <span class="nome">11.111.111 EMPRESA DO USUARIO FICTICIA</span>
+                                    <span class="inscricao">
+                                        CNPJ: 
+                                        11.111.111/0001-11
+                                    </span>
+                                    <span class="procurador">Representado por: 111.111.111-20</span>
+                                    <span class="caret"></span>
+                                </div>
+
+                            <span class="nome-mobile">Perfil</span>
+                        </a>
+                        <ul class="dropdown-menu main-menu" style="right: 0px; margin-top: 0px;">
+                            <li class="dropdown-header titulo-menu">Meu perfil:</li>
+                            <li>
+                                <a id="btnModalProcuracoes" href="javascript:void(0);">Procuração/Representação</a>
+                            </li>
+                            <li>
+                                <a href="https://www.nfse.gov.br/EmissorNacional/Perfil/Configuracao">Configurações</a>
+                            </li>
+                            <li>
+                                <a href="https://www.nfse.gov.br/EmissorNacional/Perfil/ServicosFavoritos">Serviços Favoritos</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li>
+                                <a href="https://www.nfse.gov.br/EmissorNacional/Login/Sair">Sair com segurança</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <nav class="navbar navbar-default navbar-breadcrumbs">
+        <div class="container">
+            <div class="timer pull-right">Tempo restante da sessão: <span class="sessionTimeout">19:33</span></div>
+            <div class="breadcrumbs">
+    <span class="nome-sistema">
+        <a href="https://www.nfse.gov.br/EmissorNacional/">
+            <i class="fa fa-home"></i>Home
+        </a>
+    </span>
+                <span class="separador">::</span>
+
+    NFS-e
+            <span class="separador">::</span>
+
+    Emitidas
+</div>
+        </div>
+    </nav>
+
+    <div id="main-content" class="container container-fluid-xl container-body">
+        
+
+
+
+<div id="erroAssinatura" class="alert-danger alert" style="display:none"><span class="icone"></span><a class="close" href="javascript:void(0);"></a></div>
+
+
+<h2>Notas emitidas</h2>
+
+<div id="pnlComandos" class="navbar navbar-nfse">
+    <div class="navbar-collapse" id="searchbar">
+        <ul class="nav navbar-nav">
+            <li>
+                <div class="btn-group">
+                    <a id="btnNovaNFSe2" href="https://www.nfse.gov.br/EmissorNacional/Notas/Emitidas#" class="btn btn-lg btn-primary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="line-height: 25px;">
+                        <img src="btn-novo.svg"><span>Nova NFS-e</span> <span class="caret"></span>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="https://www.nfse.gov.br/EmissorNacional/DPS/Pessoas">Emissão completa</a></li>
+                        <li><a href="https://www.nfse.gov.br/EmissorNacional/NovasOperacoes/Pessoas">Emissão para novas operações</a></li>
+                        <li><a href="https://www.nfse.gov.br/EmissorNacional/DPS/Simplificada">Emissão simplificada</a></li>
+                        <li><a href="https://www.nfse.gov.br/EmissorNacional/ByPass/Pessoas">Emissão por decisão administrativa/judicial</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a id="btnFiltros" href="https://www.nfse.gov.br/EmissorNacional/Notas/Emitidas#" class="btn btn-lg btn-info" data-toggle="tooltip" title="" data-original-title="Filtrar">
+                    <img src="btn-filtrar.svg" style="height: 21px;">
+                </a>
+            </li>
+            <li>
+                <a id="btnRecarregar" href="https://www.nfse.gov.br/EmissorNacional/Notas/Emitidas" class="btn btn-lg btn-info" data-toggle="tooltip" title="" data-original-title="Recarregar">
+                    <img src="btn-recarregar.svg" style="height: 21px;">
+                </a>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<div class="bd-callout bd-callout-info">
+    Caso nenhum filtro tenha sido informado, a lista abaixo exibirá as NFS-e emitidas nos últimos 30 dias. Para visualizar outros períodos, clique na opção "Filtrar" acima.
+</div>
+
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th class="td-data">
+                    <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Emitidas?col=data_desc">Emissão<span class="fa fa-angle-down sortIcon"></span></a>
+                </th>
+                <th class="td-competencia" style="width: 120px;text-align:center;">
+                    Competência
+                </th>
+                <th>
+                    Emitida para
+                </th>
+                <th class="td-center" style="width: 200px;">
+                    Município Emissor
+                </th>
+                <th class="td-valor" style="width: 160px;">
+                    <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Emitidas?col=valor_asc">Preço Serviço (R$)<span></span></a>
+                </th>
+                <th class="td-situacao">
+                    Situação
+                </th>
+                
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+                <tr data-chave="CHAVE-CIFRADA-FICTICIA" data-situacao="P107_NFSE_MEI_GERADA" data-valor="1500,00">
+                    <td class="td-data">
+                        01/12/2026
+                    </td>
+                    <td class="td-competencia" style="text-align:center;">
+                        12/2026
+                    </td>
+                    <td class="td-texto-grande">
+                        <div>
+                                        <img data-toggle="tooltip" title="" src="tb-tomador.svg" data-original-title="Tomador">
+                                        <span class="cnpj">22.222.222/0001-12</span>
+                                        -
+EMPRESA EXEMPLO LTDA                        </div>
+                    </td>
+                    <td class="td-center">
+Exemplópolis/SP
+                    </td>
+                    <td class="td-valor">
+                        1.500,00
+                    </td>
+                    <td class="td-situacao">
+                                    <img data-toggle="tooltip" src="tb-gerada.svg" title="" alt="NFS-e emitida" data-original-title="NFS-e emitida">
+                    </td>
+                    
+                    <td class="td-opcoes">
+                        <div class="menu-suspenso-tabela">
+                            <a class="icone-trigger" href="javascript:void(0);" data-original-title="" title="">
+                                <i class="glyphicon glyphicon-option-vertical"></i>
+                            </a>
+                            <div class="list-group menu-content" style="display: none">
+                                <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Visualizar/Index/35999992211111111000111000000000010126121234567893" class="list-group-item">
+                                    <img src="op-visualizar.svg">Visualizar
+                                </a>
+                                    <button data-bypass="false" data-novasoperacoes="false" class="list-group-item btnSubstituir">
+                                        <img src="op-substituir.svg">Substituir
+                                    </button>
+                                    <button class="list-group-item btnCancelar">
+                                        <img src="op-cancelar.svg">Cancelar NFS-e
+                                    </button>
+                                <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Download/NFSe/35999992211111111000111000000000010126121234567893" class="list-group-item">
+                                    <img src="op-xml.svg">Download XML
+                                </a>
+                                <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Download/DANFSe/35999992211111111000111000000000010126121234567893" class="list-group-item" download="">
+                                    <img src="op-pdf.svg">Download DANFS-e
+                                </a>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr data-chave="CHAVE-CIFRADA-FICTICIA" data-situacao="P107_NFSE_MEI_GERADA" data-valor="4250,00">
+                    <td class="td-data">
+                        01/12/2026
+                    </td>
+                    <td class="td-competencia" style="text-align:center;">
+                        12/2026
+                    </td>
+                    <td class="td-texto-grande">
+                        <div>
+                                        <img data-toggle="tooltip" title="" src="tb-tomador.svg" data-original-title="Tomador">
+                                        <span class="cnpj">33.333.333/0001-13</span>
+                                        -
+CLIENTE FICTICIO S.A.                        </div>
+                    </td>
+                    <td class="td-center">
+Exemplópolis/SP
+                    </td>
+                    <td class="td-valor">
+                        4.250,00
+                    </td>
+                    <td class="td-situacao">
+                                    <img data-toggle="tooltip" src="tb-gerada.svg" title="" alt="NFS-e emitida" data-original-title="NFS-e emitida">
+                    </td>
+                    
+                    <td class="td-opcoes">
+                        <div class="menu-suspenso-tabela">
+                            <a class="icone-trigger" href="javascript:void(0);" data-original-title="" title="">
+                                <i class="glyphicon glyphicon-option-vertical"></i>
+                            </a>
+                            <div class="list-group menu-content" style="display: none">
+                                <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Visualizar/Index/35999992211111111000111000000000010226121234567897" class="list-group-item">
+                                    <img src="op-visualizar.svg">Visualizar
+                                </a>
+                                    <button data-bypass="false" data-novasoperacoes="false" class="list-group-item btnSubstituir">
+                                        <img src="op-substituir.svg">Substituir
+                                    </button>
+                                    <button class="list-group-item btnCancelar">
+                                        <img src="op-cancelar.svg">Cancelar NFS-e
+                                    </button>
+                                <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Download/NFSe/35999992211111111000111000000000010226121234567897" class="list-group-item">
+                                    <img src="op-xml.svg">Download XML
+                                </a>
+                                <a href="https://www.nfse.gov.br/EmissorNacional/Notas/Download/DANFSe/35999992211111111000111000000000010226121234567897" class="list-group-item" download="">
+                                    <img src="op-pdf.svg">Download DANFS-e
+                                </a>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+        </tbody>
+    </table>
+<div class="row paginacao"><div class="col-md-12 descricao">Total de 2 registros</div></div>
+<div id="modalCancelamento" class="modal fade" tabindex="-1" role="dialog"></div>
+
+<div id="modalFiltros" class="modal fade in" tabindex="-1" role="dialog" style="display: block; padding-right: 15px;">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+<form action="https://www.nfse.gov.br/EmissorNacional/Notas/Emitidas/FiltrarNotas" id="formFiltros" method="post">                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+                    <h4 class="modal-title">Filtros para a consulta</h4>
+                </div>
+                <div class="modal-body">
+                    <input name="__RequestVerificationToken" type="hidden" value="TOKEN-FICTICIO">
+                    <div id="validation-summary" class="alert-warning alert" style="display:none;">
+                        <span class="icone"></span>
+                        <ul id="validation-errors"></ul>
+                        <a class="close" href="javascript:void(0);"></a>
+                    </div>
+
+                    <input id="col" name="col" type="hidden" value="">
+                    <input data-val="true" data-val-number="O campo pg deve ser um número." id="pg" name="pg" type="hidden" value="">
+
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="form-group form-group-lg">
+                                <label class="control-label"><span>CPF/CNPJ (Somente números)</span></label>
+                                <input class="form-control" id="busca" name="busca" type="text" value="">
+                                <span class="field-validation-valid text-danger" data-valmsg-for="busca" data-valmsg-replace="true"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bd-callout bd-callout-info">
+                        A pesquisa por data de emissão da NFS-e é restrita a um período máximo de 30 dias.
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group form-group-lg">
+                                <label class="control-label"><span>Data Inicial Emissão</span></label>
+                                <div class="input-group input-group-lg"><input class="form-control data" id="datainicio" name="datainicio" type="text" value="11/11/2026"><span class="input-group-btn"><button class="btn btn-lg btn-default btnCalendario" data-original-title="Abrir calendário" data-toggle="tooltip" id="btn_datainicio" type="button"><div class="btn-calendario"></div></button></span></div>
+                                
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group form-group-lg">
+                                <label class="control-label"><span>Data Final Emissão</span></label>
+                                <div class="input-group input-group-lg"><input class="form-control data" id="datafim" name="datafim" type="text" value="11/12/2026"><span class="input-group-btn"><button class="btn btn-lg btn-default btnCalendario" data-original-title="Abrir calendário" data-toggle="tooltip" id="btn_datafim" type="button"><div class="btn-calendario"></div></button></span></div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button id="btnSubmit" type="submit" class="btn btn-lg btn-primary">
+                        <img src="btn-confirmar.svg"><span>Aplicar filtros</span>
+                    </button>
+                    <button id="btnFechar" type="button" class="btn btn-lg btn-info" data-dismiss="modal">
+                        <img src="btn-fechar.svg"><span>Fechar</span>
+                    </button>
+                </div>
+</form>        </div>
+    </div>
+</div>
+
+    </div>
+
+    <footer>
+        <div class="parceiros">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-offset-1 col-md-2">
+                        <a href="http://idg.receita.fazenda.gov.br/" target="_blank">
+                            <img src="logo-rfb.png" class="logo" alt="Receita Federal do Brasil">
+                        </a>
+                    </div>
+                    <div class="col-md-2">
+                        <a href="http://www.sebrae.com.br/" target="_blank">
+                            <img src="logo-sebrae.png" class="logo" alt="Sebrae">
+                        </a>
+                    </div>
+                    <div class="col-md-2">
+                        <a href="http://www.cnm.org.br/" target="_blank">
+                            <img src="logo-cnm.png" class="logo" alt="Confederação Nacional dos Municípios">
+                        </a>
+                    </div>
+                    <div class="col-md-2">
+                        <a href="http://www.abrasf.org.br/" target="_blank">
+                            <img src="logo-abrasf.png" class="logo" alt="Associação Brasileira das Secretarias de Finanças das Capitais">
+                        </a>
+                    </div>
+                    <div class="col-md-2">
+                        <a href="http://portal.siscomex.gov.br/legislacao/orgaos/secretaria-de-comercio-exterior-secex" target="_blank">
+                            <img src="logo-secex.png" class="logo" alt="Secretaria de Comércio Exterior">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="info">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 logo">
+                        <img src="logo-nfse-branca-sm.svg" class="logo-branca" alt="NFS-e">
+                    </div>
+                    <div class="col-md-8 versao">
+                        Portal de Gestão NFS-e - Contribuinte | Versão 1.8.0.0
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modalLoading" class="modalBgLoading" style="display:none;">
+        <div class="loading">
+            <div class="spinner">
+                <div class="bounce1"></div>
+                <div class="bounce2"></div>
+                <div class="bounce3"></div>
+            </div>
+            <div class="texto">Por favor, aguarde...</div>
+        </div>
+    </div>
+
+    <div id="modalPessoa" class="modal fade bs-example-modal-lg" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+            </div>
+        </div>
+    </div>
+
+    <div id="modalCaptcha" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel">
+        <div class="modal-dialog modal-captcha" role="document">
+            <div class="modal-content">
+            </div>
+        </div>
+    </div>
+
+    <div id="modalProcuracoes" class="modal fade bs-example-modal-lg" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+            </div>
+        </div>
+    </div>
+
+    <!-- hCaptcha: carregar uma única vez -->
+        
+
+
+<div class="modal-backdrop fade in"></div></body></html>

@@ -1,0 +1,22 @@
+{
+  "name": "nfse-relatorio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Extensão do Chrome/Edge (Manifest V3) que gera um relatório em Excel das NFS-e do Emissor Nacional, localmente.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:e2e": "node test/e2e.js",
+    "vendor": "node scripts/vendor.js",
+    "icons": "node scripts/make-icons.js",
+    "fixtures": "node scripts/anonimizar.js",
+    "zip": "rm -f nfse-relatorio.zip && zip -qr nfse-relatorio.zip manifest.json background.js popup content lib vendor icons PRIVACIDADE.md LICENSE && echo ✔ nfse-relatorio.zip"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "exceljs": "^4.4.0",
+    "jsdom": "^31.2.0"
+  }
+}

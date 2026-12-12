@@ -1,0 +1,6 @@
+node_modules/
+# Páginas reais salvas do portal (dados pessoais). Os testes usam test/fixtures/, anonimizadas.
+amostras/
+dist/
+*.zip
+*.xlsx

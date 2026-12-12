@@ -1,0 +1,58 @@
+:root {
+  --cor: #0f766e;
+  --cor-escura: #115e59;
+  --texto: #1f2933;
+  --sutil: #64748b;
+  --borda: #cbd5e1;
+  --erro: #b91c1c;
+  --aviso: #92400e;
+  font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--texto);
+}
+body { width: 340px; margin: 0; padding: 12px 14px; }
+header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+h1 { font-size: 16px; margin: 0; }
+[hidden] { display: none !important; }
+
+fieldset { border: 1px solid var(--borda); border-radius: 6px; padding: 6px 10px 10px; margin: 0 0 10px; }
+legend { font-weight: 600; padding: 0 4px; }
+label { display: block; font-weight: 600; margin: 8px 0 4px; }
+label.opcao { font-weight: normal; margin: 6px 0 4px; display: flex; gap: 6px; align-items: flex-start; }
+label.check small { display: block; color: var(--sutil); font-size: 12px; }
+select, input[type="number"], input[type="date"] {
+  font: inherit; padding: 4px 6px; border: 1px solid var(--borda); border-radius: 4px; box-sizing: border-box;
+}
+select, input[type="number"] { width: 100%; }
+fieldset select { width: auto; margin-left: 22px; }
+.linha { display: flex; gap: 6px; align-items: center; }
+#intervalo { margin-left: 22px; }
+#intervalo input { flex: 1; min-width: 0; }
+.desativado { opacity: .5; }
+
+button {
+  font: inherit; font-weight: 600; cursor: pointer; border-radius: 6px; padding: 8px 12px;
+  border: 1px solid var(--cor); background: var(--cor); color: #fff;
+}
+button:hover { background: var(--cor-escura); }
+button:disabled { opacity: .5; cursor: default; }
+button.secundario { background: #fff; color: var(--cor); }
+button.secundario:hover { background: #f0fdfa; }
+#gerar { width: 100%; margin-top: 12px; }
+.botoes { flex-wrap: wrap; margin: 8px 0; }
+
+progress { width: 100%; height: 10px; accent-color: var(--cor); }
+#status { font-weight: 600; margin: 0 0 6px; }
+#status.erro { color: var(--erro); }
+.sutil { color: var(--sutil); font-size: 12px; }
+.erro { color: var(--erro); }
+details summary { cursor: pointer; color: var(--sutil); font-size: 12px; }
+#log {
+  max-height: 180px; overflow: auto; margin: 6px 0 0; padding: 6px 8px; list-style: none;
+  background: #f8fafc; border: 1px solid var(--borda); border-radius: 4px; font-size: 12px;
+}
+#log li.aviso { color: var(--aviso); }
+#log li.erro { color: var(--erro); }
+#log time { color: var(--sutil); margin-right: 4px; }
+footer { margin-top: 12px; border-top: 1px solid var(--borda); padding-top: 6px; display: flex; flex-direction: column; gap: 2px; align-items: flex-start; }
+button.link { background: none; border: 0; padding: 0; color: var(--cor); font-weight: normal; font-size: 12px; text-decoration: underline; }
+button.link:hover { background: none; color: var(--cor-escura); }
