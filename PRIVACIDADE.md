@@ -28,4 +28,4 @@ A extensão não pede nem lê senha, certificado digital ou dados de login.
 
 ## Contato
 
-Dúvidas ou problemas: abra uma issue no repositório do projeto.
+Dúvidas ou problemas: abra uma issue em https://github.com/VictorAndradeXD/nfse-relatorio/issues.

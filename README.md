@@ -1,5 +1,7 @@
 # NFS-e Relatório
 
+[![Testes](https://github.com/VictorAndradeXD/nfse-relatorio/actions/workflows/test.yml/badge.svg)](https://github.com/VictorAndradeXD/nfse-relatorio/actions/workflows/test.yml)
+
 Extensão para Chrome e Edge (Manifest V3) que gera uma planilha Excel (.xlsx) com as suas NFS-e **emitidas** e **recebidas** no [Emissor Nacional](https://www.nfse.gov.br/EmissorNacional), para um ano inteiro ou qualquer período. O filtro do portal aceita no máximo 30 dias por consulta; a extensão faz as consultas por você.
 
 - Usa a sessão que você já abriu no portal. **Não faz login, não pede senha nem certificado.**
@@ -8,7 +10,7 @@ Extensão para Chrome e Edge (Manifest V3) que gera uma planilha Excel (.xlsx) c
 
 ## Instalação (modo desenvolvedor)
 
-1. Baixe ou clone esta pasta. Não precisa compilar nada: a biblioteca de Excel já vem em `vendor/`.
+1. Baixe o projeto: no GitHub, **Code → Download ZIP** e descompacte (ou `git clone`). Não precisa compilar nada: a biblioteca de Excel já vem em `vendor/`.
 2. **Chrome:** abra `chrome://extensions`, ligue o **Modo do desenvolvedor** (canto superior direito) e clique em **Carregar sem compactação**. Escolha a pasta do projeto (a que tem o `manifest.json`).
    **Edge:** abra `edge://extensions`, ligue o **Modo de desenvolvedor** e clique em **Carregar descompactada**.
 3. Fixe o ícone da extensão na barra (ícone de quebra-cabeça → alfinete).

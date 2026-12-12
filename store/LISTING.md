@@ -4,7 +4,6 @@ Tudo o que o painel de desenvolvedor pede, pronto para copiar e colar. O pacote 
 
 ## Pendências antes de enviar
 
-- **Política de privacidade em URL pública.** A loja pede um link. Publique o `PRIVACIDADE.md` (por exemplo no GitHub, se o repositório for público) e use esse endereço.
 - **Capturas de tela** de 1280×800 ou 640×400 (pelo menos 1). `FOTOS=pasta npm run test:e2e` salva o popup em cada estado, com dados fictícios, como ponto de partida.
 - **Bloco promocional** de 440×280 (opcional).
 - **Conta de desenvolvedor** na Chrome Web Store (taxa única) ou no Microsoft Partner Center, para o Edge (gratuito).
@@ -44,6 +43,8 @@ Tudo o que o painel de desenvolvedor pede, pronto para copiar e colar. O pacote 
 > • Faz uma pausa entre as consultas para não sobrecarregar o portal
 >
 > Extensão não oficial, sem vínculo com a Receita Federal, o Comitê Gestor da NFS-e ou o gov.br.
+>
+> Código aberto: https://github.com/VictorAndradeXD/nfse-relatorio
 
 ## Privacidade (aba "Privacy practices")
 
@@ -70,4 +71,4 @@ Tudo o que o painel de desenvolvedor pede, pronto para copiar e colar. O pacote 
 
 Observação para o revisor: os dados são lidos do portal e processados só no navegador; a única saída é o arquivo baixado pelo próprio usuário.
 
-**URL da política de privacidade:** (endereço público do `PRIVACIDADE.md`)
+**URL da política de privacidade:** https://github.com/VictorAndradeXD/nfse-relatorio/blob/main/PRIVACIDADE.md
