@@ -8,14 +8,18 @@ Extensão para Chrome e Edge (Manifest V3) que gera uma planilha Excel (.xlsx) c
 - **Nenhum dado sai do seu computador**: sem servidor, sem analytics, sem terceiros. A planilha é montada no próprio navegador.
 - Extensão **não oficial**, sem vínculo com a Receita Federal, o Comitê Gestor da NFS-e ou o gov.br.
 
-## Instalação (modo desenvolvedor)
+## Instalação
 
-1. Baixe o projeto: no GitHub, **Code → Download ZIP** e descompacte (ou `git clone`). Não precisa compilar nada: a biblioteca de Excel já vem em `vendor/`.
-2. **Chrome:** abra `chrome://extensions`, ligue o **Modo do desenvolvedor** (canto superior direito) e clique em **Carregar sem compactação**. Escolha a pasta do projeto (a que tem o `manifest.json`).
+A extensão ainda não está na Chrome Web Store; instale em modo desenvolvedor, leva um minuto:
+
+1. **Baixe o [`nfse-relatorio.zip`](https://github.com/VictorAndradeXD/nfse-relatorio/releases/latest/download/nfse-relatorio.zip)** (versão mais recente; outras em [Releases](https://github.com/VictorAndradeXD/nfse-relatorio/releases)) e descompacte numa pasta que você não vá apagar, por exemplo `Documentos/nfse-relatorio`. O navegador carrega a extensão dessa pasta toda vez que abre.
+2. **Chrome:** abra `chrome://extensions`, ligue o **Modo do desenvolvedor** (canto superior direito) e clique em **Carregar sem compactação**. Escolha a pasta descompactada (a que tem o `manifest.json`).
    **Edge:** abra `edge://extensions`, ligue o **Modo de desenvolvedor** e clique em **Carregar descompactada**.
 3. Fixe o ícone da extensão na barra (ícone de quebra-cabeça → alfinete).
 
-Para atualizar depois de baixar uma versão nova, clique no botão de recarregar da extensão em `chrome://extensions`. O popup percebe quando a aba do portal ainda tem a versão anterior e a troca sozinho (ou pede um F5, se não conseguir).
+O Chrome pode mostrar de vez em quando um aviso sobre extensões em modo desenvolvedor; é esperado para extensões instaladas fora da loja.
+
+Para atualizar, baixe o zip novo, descompacte por cima da mesma pasta e clique no botão de recarregar da extensão em `chrome://extensions`. O popup percebe quando a aba do portal ainda tem a versão anterior e a troca sozinho (ou pede um F5, se não conseguir).
 
 ## Como usar
 

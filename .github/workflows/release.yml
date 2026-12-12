@@ -1,0 +1,40 @@
+name: Release
+
+# Ao enviar uma tag vX.Y.Z (igual à "version" do manifest.json), roda os testes
+# e publica uma Release com o pacote da extensão pronto para instalar.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Tag igual à versão do manifest
+        run: |
+          v=$(node -p 'require("./manifest.json").version')
+          [ "v$v" = "$GITHUB_REF_NAME" ] || { echo "tag $GITHUB_REF_NAME, manifest $v"; exit 1; }
+      - run: npm test
+      - run: npm run test:e2e
+        env:
+          CHROME_PATH: google-chrome
+      - name: Empacota
+        run: npm run zip
+      - name: Publica a Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" nfse-relatorio.zip \
+            --title "NFS-e Relatório $GITHUB_REF_NAME" \
+            --notes "**Para instalar:** baixe o \`nfse-relatorio.zip\` abaixo, descompacte numa pasta e siga o passo a passo do [README](https://github.com/${{ github.repository }}#instalação).
+
+          O arquivo tem só a extensão (sem testes e scripts de desenvolvimento)."
